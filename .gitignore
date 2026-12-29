@@ -184,3 +184,8 @@ cython_debug/
 *.exe
 ffmpeg/
 ffprobe/
+
+config.json
+descargadas_*.txt
+*.mp3
+*.m4a
